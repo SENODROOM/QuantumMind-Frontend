@@ -70,7 +70,7 @@ const Sidebar = ({ isOpen, onToggle }) => {
             <div className="sidebar__logo-icon">
               <img src="/logo.png" alt="Logo" style={{ width: '100%', height: '100%', objectFit: 'contain' }} />
             </div>
-            <span className="sidebar__logo-text">AnonymousThinker</span>
+            <span className="sidebar__logo-text">QuantumMind</span>
           </div>
           <button onClick={handleNewChat} className="sidebar__new-btn" title="New Chat">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">

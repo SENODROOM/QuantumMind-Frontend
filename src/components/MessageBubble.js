@@ -58,7 +58,7 @@ const MessageBubble = ({ message, isLast }) => {
 
       <div className="msg-content-wrap">
         {!isUser && (
-          <span className="msg-role-name">AnonymousThinker</span>
+          <span className="msg-role-name">QuantumMind</span>
         )}
 
         <div className={`msg-bubble msg-bubble--${isUser ? 'user' : 'ai'}${message.comparisonContent ? ' msg-bubble--comparison' : ''}`}>
@@ -135,7 +135,7 @@ export const TypingIndicator = () => (
       </svg>
     </div>
     <div>
-      <span className="msg-role-name">AnonymousThinker</span>
+      <span className="msg-role-name">QuantumMind</span>
       <div className="typing-bubble">
         {[0, 1, 2].map(i => (
           <div

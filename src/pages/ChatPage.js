@@ -6,10 +6,10 @@ import Sidebar from '../components/Sidebar';
 import MessageBubble, { TypingIndicator } from '../components/MessageBubble';
 
 const WELCOME_PROMPTS = [
-  "How can I help you defend the truth today?",
-  "Ready to explore logical proofs and theological depth.",
-  "Ask me anything about comparative religion or logic.",
-  "Let's reason through the most challenging questions together.",
+  "How can I help you build something amazing today?",
+  "Ready to debug, architect, or solve complex problems.",
+  "Ask me anything about coding, systems, or logic.",
+  "Let's iterate on your next big idea together.",
 ];
 
 const ChatPage = () => {
@@ -137,15 +137,15 @@ const ChatPage = () => {
               <div className="welcome__logo">
                 <img src="/logo.png" alt="Logo" />
               </div>
-              <h1 className="welcome__title">AnonymousThinker</h1>
+              <h1 className="welcome__title">QuantumMind</h1>
               <p className="welcome__subtitle">{welcomePrompt}</p>
 
               <div className="suggestions">
                 {[
-                  { icon: '🛡️', text: 'Logically refute the claim that the universe has no beginning', label: 'LOGIC' },
-                  { icon: '☪️', text: 'Key theological differences between Islam and Christianity', label: 'COMPARATIVE' },
-                  { icon: '📜', text: 'Explain the preservation of the Quranic text recorded in history', label: 'HISTORY' },
-                  { icon: '🧠', text: 'Respond to the "Problem of Evil" from an Islamic perspective', label: 'PHILOSOPHY' },
+                  { icon: '💻', text: 'Architect a scalable microservices backend in Node.js', label: 'SYSTEMS' },
+                  { icon: '⚛️', text: 'Optimize a React component for better performance', label: 'FRONTEND' },
+                  { icon: '🔧', text: 'Write a Python script to automate data processing', label: 'AUTOMATION' },
+                  { icon: '🧠', text: 'Explain the principles of clean code and SOLID architecture', label: 'PRINCIPLES' },
                 ].map((s, i) => (
                   <button key={i} onClick={() => handleSuggestion(s.text)} className="suggestion-card">
                     <span className="suggestion-card__icon">{s.icon}</span>
@@ -189,7 +189,7 @@ const ChatPage = () => {
               value={input}
               onChange={e => setInput(e.target.value)}
               onKeyDown={handleKeyDown}
-              placeholder="Message AnonymousThinker... (Shift+Enter for new line)"
+              placeholder="Message QuantumMind... (Shift+Enter for new line)"
               className="input-textarea"
               rows={1}
               disabled={sending}
@@ -222,7 +222,7 @@ const ChatPage = () => {
             </div>
           </div>
           <p className="input-disclaimer">
-            AnonymousThinker can make mistakes. Verify important info.
+            QuantumMind can make mistakes. Verify important info.
           </p>
         </div>
       </main>
